@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-27T16:56+00:00",
+ "actualizado": "2026-11-28T15:46+00:00",
  "ofertas": [
   {
    "empresa": "EY",
@@ -48,22 +48,6 @@
    "primera_vez_vista": "2026-11-25",
    "etiquetas": [],
    "id": "6ccce684780a"
-  },
-  {
-   "empresa": "KPMG",
-   "titulo": "Tech Program - Prácticas Auditoría Tecnológica - Enero 2027 Madrid",
-   "url": "https://carreras.kpmg.es/job/Madrid-Tech-Program-Pr%C3%A1cticas-Auditor%C3%ADa-Tecnol%C3%B3gica-Enero-2027-Madrid-28046/1459590833/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "ciudad": "Madrid",
-   "ubicacion_original": "Madrid, ES, 28046",
-   "pais": "Spain",
-   "sector": "Consultoría",
-   "departamento": "",
-   "modalidad": "",
-   "fecha_publicacion": "2026-11-23",
-   "descripcion": "La tecnología forma parte de los procesos más críticos de las organizaciones. Por eso, la auditoría necesita profesionales capaces de comprender estos entornos y garantizar que son fiables, seguros y eficaces. En KPMG, desde el área de K-TIA, ayudamos a las empresas a generar confianza sobre los sistemas, aplicaciones y datos en los que sustentan su actividad y su toma de decisiones. Desde el primer día formarás parte de proyectos en compañías de distintos sectores, trabajando junto a profesionales de auditoría y tecnología para comprender cómo funcionan sus entornos tecnológicos, identificar riesgos y conocer el papel que desempeñan en el negocio. ¿Qué harás? · Participar en la revisión de sistemas, aplicaciones y procesos tecnológicos de compañías líderes. · Analizar controles relacionados con ciberseguridad, accesos, gestión de cambios, operaciones y gobierno del dato. · Utilizar herramientas de análisis de datos y automatización para obtener evidencias y detectar riesgos. · Colaborar con equipos multidisciplinares de auditoría financiera y tecnología. · Adquirir una visión global sobre cómo la tecnología impulsa y protege los negocios. · Trabajar con herramientas y metodologías que están transformando la auditoría mediante analítica avanzada e inteligencia artificial. ¿Qué buscamos? Buscamos personas con interés en los datos, la innovación y la tecnología, con capacidad analítica, curiosidad por aprender y motivación para trabajar en equipo. Estudiantes de último curso o recién titulados en: · Ingeniería Informática · ADE + Informática · ADE + Business Analytics · Ciencia de Datos · Ingeniería Industrial · Telecomunicaciones · Titulaciones afines Encajarás especialmente bien si... · Te interesa comprender cómo la tecnología impacta en las organizaciones. · Disfrutas analizando información y resolviendo problemas. · Te atraen ámbitos como la ciberseguridad, los datos o la inteligencia artificial. · Buscas desarrollar una carrera en la intersección entre tecnología y negocio. En KPMG tendrás la oportunidad de aprender de profesionales expertos, trabajar con compañías líderes y desarrollar una base sólida para construir tu futuro profesional.",
-   "primera_vez_vista": "2026-11-25",
-   "etiquetas": [],
-   "id": "f896f6163489"
   },
   {
    "empresa": "Deloitte",
@@ -236,7 +220,7 @@
   {
    "empresa": "Indra / Minsait",
    "estado": "ok",
-   "total": 43,
+   "total": 42,
    "practicas_it": 1
   },
   {
@@ -248,19 +232,19 @@
   {
    "empresa": "Deloitte",
    "estado": "ok",
-   "total": 55,
+   "total": 56,
    "practicas_it": 2
   },
   {
    "empresa": "KPMG",
    "estado": "ok",
    "total": 31,
-   "practicas_it": 6
+   "practicas_it": 5
   },
   {
    "empresa": "EY",
    "estado": "ok",
-   "total": 83,
+   "total": 84,
    "practicas_it": 1
   },
   {
@@ -371,7 +355,7 @@
   {
    "empresa": "Cabify",
    "estado": "ok",
-   "total": 39,
+   "total": 38,
    "practicas_it": 0
   },
   {
