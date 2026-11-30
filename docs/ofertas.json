@@ -1,6 +1,22 @@
 {
- "actualizado": "2026-11-29T15:48+00:00",
+ "actualizado": "2026-11-30T19:39+00:00",
  "ofertas": [
+  {
+   "empresa": "Deloitte",
+   "titulo": "Programa GlowUp - Prácticas ServiceNow, Technology Strategy",
+   "url": "https://empleo.es.deloitte.com/job/Madrid-Programa-GlowUp-Pr%C3%A1cticas-ServiceNow%2C-Technology-Strategy/1461640233/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "ciudad": "Madrid",
+   "ubicacion_original": "Madrid, ES",
+   "pais": "Spain",
+   "sector": "Consultoría",
+   "departamento": "",
+   "modalidad": "",
+   "fecha_publicacion": "2026-11-30",
+   "descripcion": "¿Te imaginas dar tu primer Glow up profesional participando en la transformación de las principales organizaciones nacionales e internacionales? En Deloitte estamos comprometidos con generar un impacto en la sociedad, en nuestros clientes y en ti. Desde nuestro programa de prácticas Glow up estamos buscando personas que se incorporen a nuestras distintas áreas de negocio para para entrar al mercado laboral por la puerta grande. Desde el primer día: Te integrarás en los equipos para participar en proyectos de los que aprenderás en primera persona Contribuirás desde tu nivel de experiencia a resolver los retos más complejos de nuestros clientes nacionales e internacionales Contarás con el acompañamiento de un tutor o tutora desde el momento de tu incorporación, que te ayudará a construir tu camino y estará a tu lado en tu recorrido dentro del equipo. Vivirás un auténtico proceso de glow up profesional: te pondrás a prueba, descubrirás nuevas habilidades, trabajarás con personas que te inspiran y empezarás a construir tu trayectoria desde dentro de una firma líder. Buscamos estudiantes con ganas de aprender y participar en proyectos de transformación digital en nuestro equipo de ServiceNow. ServiceNow es la práctica de consultoría estratégica de Deloitte que cuenta con más de 30 profesionales y asesora a clientes en la transformación digital de sus procesos tecnológicos y de negocio, de la mano del fabricante ServiceNow, del que Deloitte es Global Elite Partner. 👉 El programa comenzará en enero y se extenderá hasta junio o julio (según tu disponibilidad). Al finalizar, tendrás la posibilidad de consolidar tu experiencia con un contrato indefinido y seguir creciendo con nosotros. ¿Qué harás en tu día a día? Durante tus prácticas colaborarás con el equipo en: Procesos de ITIL: Ayudamos a las empresas a definir los procesos de ITIL (gestión de incidencias, CMDB, gestión de peticiones, gestión de cambios, gestión de problemas) y su posterior implantación Gestión de la demanda tecnológica : Definición e implantación de un modelo de gestión de las solicitudes que un departamento tecnológico recibe por parte del resto de áreas de una compañía; presupuestación económica, valoración técnica, estimación de tiempos… PPM (Project portfolio management): Definición e implantación de diferentes metodologías para la gestión de proyectos (tecnológicos o de negocio); Waterfall, Agile, Safe… y su agrupación en portfolios y programas para una gestión controlada y eficiente Otros procesos empresariales: Ayudar a liderar la transformación digital de otros departamentos de las compañías ; Recursos Humanos, Customer service, Ciberseguridad… Diseñando una experiencia digital de empleado sólida y consistente, que permita una experiencia personalizada y diferencial a través de la implantación en Servicenow Servicios Gestionados Recurrentes: Acompañamiento a los clientes en la evolución de la herramienta para que puedan sacar el mayor rendimiento y beneficio Reporting & PA: Gracias a toda la información recogida en la herramienta proporcionar a los clientes una visión global mediante cuadros de mandos Integraciones con otros sistemas (SAP, Salesforce..): Construir integraciones con otros sistemas tecnológicos para el intercambio de información Lo que buscamos en ti Más que experiencia, buscamos ganas de aprender y crecer en un entorno dinámico. Nos encantaría que cuentes con: Mentalidad analítica, curiosidad y ganas de aprender. Capacidad de trabajo en equipo y buena comunicación. Interés por la tecnología, la consultoría y la mejora de procesos Requisitos formativos y técnicos Estar cursando un Grado/Máster en Ingeniería u otras titulaciones técnicas Conocimientos básicos de programación Se valorarán nociones de ITIL y metodologías de gestión de proyectos Nivel de inglés medio/alto ¿Qué te ofrecemos? La posibilidad de formarte en proyectos reales de compañías líderes en su sector. Acompañamiento y mentoring por parte de expertos del equipo. Un entorno cola",
+   "primera_vez_vista": "2026-11-30",
+   "etiquetas": [],
+   "id": "abc072c31de0"
+  },
   {
    "empresa": "EY",
    "titulo": "Prácticas Technology Consulting  - Enero 2027 Bilbao",
@@ -214,7 +230,7 @@
   {
    "empresa": "Telefónica",
    "estado": "ok",
-   "total": 43,
+   "total": 44,
    "practicas_it": 4
   },
   {
@@ -232,8 +248,8 @@
   {
    "empresa": "Deloitte",
    "estado": "ok",
-   "total": 56,
-   "practicas_it": 2
+   "total": 55,
+   "practicas_it": 3
   },
   {
    "empresa": "KPMG",
@@ -244,7 +260,7 @@
   {
    "empresa": "EY",
    "estado": "ok",
-   "total": 83,
+   "total": 85,
    "practicas_it": 1
   },
   {
@@ -355,7 +371,7 @@
   {
    "empresa": "Cabify",
    "estado": "ok",
-   "total": 38,
+   "total": 37,
    "practicas_it": 0
   },
   {
