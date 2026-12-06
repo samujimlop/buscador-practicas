@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T15:52+00:00",
+ "actualizado": "2026-12-06T15:54+00:00",
  "ofertas": [
   {
    "empresa": "Deloitte",
@@ -204,19 +204,19 @@
   {
    "empresa": "Indra / Minsait",
    "estado": "ok",
-   "total": 42,
+   "total": 43,
    "practicas_it": 1
   },
   {
    "empresa": "CaixaBank",
    "estado": "ok",
-   "total": 37,
+   "total": 38,
    "practicas_it": 0
   },
   {
    "empresa": "Deloitte",
    "estado": "ok",
-   "total": 55,
+   "total": 56,
    "practicas_it": 2
   },
   {
