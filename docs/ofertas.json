@@ -1,6 +1,22 @@
 {
- "actualizado": "2026-12-09T21:32+00:00",
+ "actualizado": "2026-12-10T23:20+00:00",
  "ofertas": [
+  {
+   "empresa": "Deloitte",
+   "titulo": "Glow Up - Programa de prácticas DLegal Tech 2027",
+   "url": "https://empleo.es.deloitte.com/job/Madrid-Glow-Up-Programa-de-pr%C3%A1cticas-DLegal-Tech-2027/1465194233/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "ciudad": "Madrid",
+   "ubicacion_original": "Madrid, ES",
+   "pais": "Spain",
+   "sector": "Consultoría",
+   "departamento": "",
+   "modalidad": "",
+   "fecha_publicacion": "2026-12-10",
+   "descripcion": "¿Te imaginas dar tu primer Glow up profesional participando en la transformación de las principales organizaciones nacionales e internacionales? En Deloitte estamos comprometidos con generar un impacto en la sociedad, en nuestros clientes y en ti. Desde nuestro programa de prácticas Glow up estamos buscando personas que se incorporen a nuestras distintas áreas de negocio para para entrar al mercado laboral por la puerta grande. Desde el primer día: Te integrarás en los equipos para participar en proyectos de los que aprenderás en primera persona Contribuirás desde tu nivel de experiencia a resolver los retos más complejos de nuestros clientes nacionales e internacionales Contarás con el acompañamiento de un tutor o tutora desde el momento de tu incorporación, que te ayudará a construir tu camino y estará a tu lado en tu recorrido dentro del equipo. Vivirás un auténtico proceso de glow up profesional: te pondrás a prueba, descubrirás nuevas habilidades, trabajarás con personas que te inspiran y empezarás a construir tu trayectoria desde dentro de una firma líder. ¿Eres estudiante de Derecho y Business Analytics y quieres tener un primer contacto con el mundo laboral? ¡Este programa es para ti! El programa consiste en dar apoyo al equipo de Digital Law el cual tiene un componente tecnológico y de análisis del dato alto. Podrás dar apoyo general al equipo de Digital Law en las siguientes funciones: • Resolución de consultas recurrentes en materia de IP y Protección de Datos. • Preparación de informes y notas legales. • Asistencia a reuniones con cliente. • Apoyo en la preparación de escritos (respuesta a solicitudes de información de la AEPD, recursos contencioso administrativos, entre otros). • Asesoramiento en materia de protección de datos para todo tipo de clientes. • Apoyo en la preparación de Due Diligence IP. • Búsqueda de jurisprudencia y doctrina relevantes. • Traducción de informes y documentos legales. • Asistencia en la impartición de sesiones formativas en las materias de referencia. Cada año Deloitte Legal ofrece la oportunidad de participar en este programa en de enero a junio de 2027 (6 meses) a jornada completa. ¿Cómo te imaginamos? Si eres estudiante de último curso de Derecho y Business Analytics / Legal Tech, cuentas con una nota media superior al 7, alto nivel de inglés y mucha motivación y ganas de desarrollarte en un ambiente multidisciplinar e internacional, ¡te estamos esperando! ¿Cómo es trabajar en Deloitte? 🤩 Proyectos de alto impacto donde tendrás un largo recorrido y aprendizaje ☯️ Un día a día híbrido-flexible: tendrás horario flexible y un buen equilibrio entre el teletrabajo y el trabajo en equipo en nuestras oficinas o las de nuestros clientes ⚽ Buen ambiente dentro y fuera de la oficina: disfrutarás de varios teambuildings al año, actividades culturales y deportivas… ¡y mucho más! 🧘‍♀️ Bienestar integral: cuídate con nuestro programa de salud física, mental y financiera… ¡y con equipo médico en las oficinas! 🤲 Impacto social: podrás apuntarte a una gran cantidad de voluntariados de alcance nacional e internacional y a proyectos pro-bono con los que poner tu tiempo y talento al servicio de quienes más lo necesitan 🗣️ Cultura del feedback y aprendizaje continuo: crecerás en un entorno inclusivo donde la igualdad de oportunidades y tu plan personalizado de formación impulsarán tu desarrollo. Si quieres dar tu primer paso en el mundo laboral dando un glowup... ¡Deloitte es el lugar!",
+   "primera_vez_vista": "2026-12-10",
+   "etiquetas": [],
+   "id": "ea584dab96a1"
+  },
   {
    "empresa": "KPMG",
    "titulo": "Tech Program - Cyber Microsoft Barcelona - Octubre 2026",
@@ -278,7 +294,7 @@
   {
    "empresa": "Telefónica",
    "estado": "ok",
-   "total": 47,
+   "total": 44,
    "practicas_it": 2
   },
   {
@@ -290,14 +306,14 @@
   {
    "empresa": "CaixaBank",
    "estado": "ok",
-   "total": 38,
+   "total": 37,
    "practicas_it": 0
   },
   {
    "empresa": "Deloitte",
    "estado": "ok",
-   "total": 60,
-   "practicas_it": 6
+   "total": 59,
+   "practicas_it": 7
   },
   {
    "empresa": "KPMG",
