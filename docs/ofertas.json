@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T23:20+00:00",
+ "actualizado": "2026-12-11T23:51+00:00",
  "ofertas": [
   {
    "empresa": "Deloitte",
@@ -294,19 +294,19 @@
   {
    "empresa": "Telefónica",
    "estado": "ok",
-   "total": 44,
+   "total": 43,
    "practicas_it": 2
   },
   {
    "empresa": "Indra / Minsait",
    "estado": "ok",
-   "total": 44,
+   "total": 43,
    "practicas_it": 1
   },
   {
    "empresa": "CaixaBank",
    "estado": "ok",
-   "total": 37,
+   "total": 34,
    "practicas_it": 0
   },
   {
@@ -324,7 +324,7 @@
   {
    "empresa": "EY",
    "estado": "ok",
-   "total": 94,
+   "total": 93,
    "practicas_it": 3
   },
   {
@@ -435,7 +435,7 @@
   {
    "empresa": "Cabify",
    "estado": "ok",
-   "total": 28,
+   "total": 29,
    "practicas_it": 0
   },
   {
