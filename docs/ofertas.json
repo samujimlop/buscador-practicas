@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-18T13:12+00:00",
+ "actualizado": "2026-12-19T12:40+00:00",
  "ofertas": [
   {
    "empresa": "KPMG",
-   "titulo": "Tech Program - Prácticas Ciberseguridad Cloud - Enero 2027 Madrid",
-   "url": "https://carreras.kpmg.es/job/Madrid-Tech-Program-Pr%C3%A1cticas-Ciberseguridad-Cloud-Enero-2027-Madrid-28046/1467641733/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "ciudad": "Madrid",
-   "ubicacion_original": "Madrid, ES, 28046",
+   "titulo": "Tech Program Barcelona - Prácticas I+D+I - Octubre 2026",
+   "url": "https://carreras.kpmg.es/job/Barcelona-L'Hospitalet-de-Llob-Tech-Program-Barcelona-Pr%C3%A1cticas-I%2BD%2BI-Octubre-2026-08908/1419199733/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "ciudad": "Barcelona",
+   "ubicacion_original": "Barcelona L'Hospitalet de Llob, ES, 08908",
    "pais": "Spain",
    "sector": "Consultoría",
    "departamento": "",
    "modalidad": "",
-   "fecha_publicacion": "2026-12-18",
-   "descripcion": "¿Te interesa la ingeniería aplicada a la ciberseguridad, la nube y la protección de modelos de IA? ¡Únete al Tech Program de KPMG en Madrid – Área de Cloud & Cyber Security ! En KPMG Madrid buscamos estudiantes de máster en ingeniería o informática que quieran trabajar en el análisis, diseño y evaluación de arquitecturas cloud seguras, ayudando a nuestros clientes a proteger sus servicios, datos y modelos de inteligencia artificial. Desde el equipo de Cloud Security, transformamos arquitecturas, configuraciones, normativas y servicios cloud en evidencia técnica para resolver retos críticos de seguridad. ¿En qué tipo de proyectos participarás? Desde la evaluación de la seguridad de plataformas multicloud para compañías globales, hasta el diseño de arquitecturas Zero Trust, la protección de modelos de IA generativa con LLM Firewalls o la definición de estrategias de resiliencia y recuperación ante desastres. Aquí, la ingeniería y la ciberseguridad se convierten en impacto real. ¿Qué harás? En Seguridad en Cloud: Analizar configuraciones y arquitecturas en AWS, Azure o GCP para identificar riesgos.Participar en evaluaciones con tecnologías líderes (CNAPP, DSPM, AI‑SPM).Ayudar en la definición de modelos de gobierno y cumplimiento (NIST, ISO, ENS…). En Arquitectura de Seguridad: Diseñar arquitecturas Zero Trust y cloud‑native.Dar soporte a proyectos en soluciones SASE/SSE, SD‑WAN y seguridad de red/perímetro.Colaborar en proyectos de protección de IA: LLM Firewall, AI Gateway y pruebas de robustez/ética. En Resiliencia en la Nube: Evaluar estrategias de backup y almacenamiento inmutable.Participar en diseños de DRP y pruebas controladas de continuidad.Contribuir en proyectos de Site Recovery as a Service y escritorios virtuales de contingencia. ¿Qué buscamos? Estudiantes de Máster en Ingeniería Informática, Telecomunicaciones o similares. Interés por cloud, ciberseguridad, redes o IA aplicada. Perfil analítico, con pensamiento estructurado y capacidad de comunicación. Nivel alto de inglés. Posibilidad de firmar convenio de prácticas a partir de marzo 2027 . Ganas de aprender, aportar y crecer en un entorno altamente tecnológico. ¿Qué te ofrecemos? Prácticas en un entorno innovador, experto y colaborativo. Flexibilidad horaria para compaginar con tus estudios. Formación continua y mentoring por parte de profesionales senior. Excelente ambiente laboral y oportunidades de desarrollo. Ubicación: Madrid Modelo de trabajo: Híbrido Inicio: Marzo 2027",
-   "primera_vez_vista": "2026-12-18",
+   "fecha_publicacion": "2026-12-19",
+   "descripcion": "La tecnología está transformando radicalmente el mundo empresarial. En KPMG ayudamos a las empresas y a la sociedad a responder a los desafíos de la nueva era de disrupción, y nos anticipamos a las tendencias desde el conocimiento, la innovación y la inversión en tecnología. Te incorporarás a nuestro equipo de I+D+i en Barcelona , especializado en la financiación de la Investigación, el Desarrollo y la Innovación Tecnológica, donde ayudamos a las empresas a impulsar sus proyectos innovadores a través de incentivos fiscales, deducciones por I+D+i, ayudas y subvenciones públicas. ¿Estás acabando la carrera? ¿Te gustaría tener una experiencia de prácticas inolvidable? ¡Comenzamos nuestro programa de prácticas dirigido a talento STEM para Octubre 2026! ¿Qué buscamos? Formación: Estudiante de último año de Grado o Máster en Ingeniería o similar. Nivel de inglés B2 o superior. Posibilidad de firmar un convenio con la universidad a partir de Octubre 2026 de 6 meses de duración. Interés por la innovación, la tecnología y la consultoría. Proactividad y ganas de aprender en un entorno dinámica ¿Qué harás? Colaborar en la identificación de proyectos innovadores. Apoyar en el análisis técnico y financiero de proyectos y en la gestión documental para la obtención de incentivos fiscales y ayudas públicas. Participar en la tramitación de certificados y subvenciones, trabajando mano a mano con expertos en innovación y financiación. Aprender sobre deducciones fiscales, bonificaciones y otros mecanismos de financiación disponibles para impulsar la I+D+i en nuestros clientes. Formarás parte de un equipo joven, dinámico y multidisciplinar, donde tendrás la oportunidad de aprender de los mejores profesionales y desarrollar tu carrera en un entorno innovador. Si te apasiona la tecnología y quieres vivir una experiencia que marcará el inicio de tu carrera profesional, ¡queremos conocerte! Inscríbete y únete al equipo de I+D+i de KPMG en Barcelona.",
+   "primera_vez_vista": "2026-12-19",
    "etiquetas": [],
-   "id": "aab92c76aed0"
+   "id": "27cba5279fb8"
   },
   {
    "empresa": "KPMG",
@@ -48,6 +48,22 @@
    "primera_vez_vista": "2026-12-18",
    "etiquetas": [],
    "id": "d522c3654693"
+  },
+  {
+   "empresa": "KPMG",
+   "titulo": "Tech Program - Prácticas Ciberseguridad Cloud - Enero 2027 Madrid",
+   "url": "https://carreras.kpmg.es/job/Madrid-Tech-Program-Pr%C3%A1cticas-Ciberseguridad-Cloud-Enero-2027-Madrid-28046/1467641733/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "ciudad": "Madrid",
+   "ubicacion_original": "Madrid, ES, 28046",
+   "pais": "Spain",
+   "sector": "Consultoría",
+   "departamento": "",
+   "modalidad": "",
+   "fecha_publicacion": "2026-12-18",
+   "descripcion": "¿Te interesa la ingeniería aplicada a la ciberseguridad, la nube y la protección de modelos de IA? ¡Únete al Tech Program de KPMG en Madrid – Área de Cloud & Cyber Security ! En KPMG Madrid buscamos estudiantes de máster en ingeniería o informática que quieran trabajar en el análisis, diseño y evaluación de arquitecturas cloud seguras, ayudando a nuestros clientes a proteger sus servicios, datos y modelos de inteligencia artificial. Desde el equipo de Cloud Security, transformamos arquitecturas, configuraciones, normativas y servicios cloud en evidencia técnica para resolver retos críticos de seguridad. ¿En qué tipo de proyectos participarás? Desde la evaluación de la seguridad de plataformas multicloud para compañías globales, hasta el diseño de arquitecturas Zero Trust, la protección de modelos de IA generativa con LLM Firewalls o la definición de estrategias de resiliencia y recuperación ante desastres. Aquí, la ingeniería y la ciberseguridad se convierten en impacto real. ¿Qué harás? En Seguridad en Cloud: Analizar configuraciones y arquitecturas en AWS, Azure o GCP para identificar riesgos.Participar en evaluaciones con tecnologías líderes (CNAPP, DSPM, AI‑SPM).Ayudar en la definición de modelos de gobierno y cumplimiento (NIST, ISO, ENS…). En Arquitectura de Seguridad: Diseñar arquitecturas Zero Trust y cloud‑native.Dar soporte a proyectos en soluciones SASE/SSE, SD‑WAN y seguridad de red/perímetro.Colaborar en proyectos de protección de IA: LLM Firewall, AI Gateway y pruebas de robustez/ética. En Resiliencia en la Nube: Evaluar estrategias de backup y almacenamiento inmutable.Participar en diseños de DRP y pruebas controladas de continuidad.Contribuir en proyectos de Site Recovery as a Service y escritorios virtuales de contingencia. ¿Qué buscamos? Estudiantes de Máster en Ingeniería Informática, Telecomunicaciones o similares. Interés por cloud, ciberseguridad, redes o IA aplicada. Perfil analítico, con pensamiento estructurado y capacidad de comunicación. Nivel alto de inglés. Posibilidad de firmar convenio de prácticas a partir de marzo 2027 . Ganas de aprender, aportar y crecer en un entorno altamente tecnológico. ¿Qué te ofrecemos? Prácticas en un entorno innovador, experto y colaborativo. Flexibilidad horaria para compaginar con tus estudios. Formación continua y mentoring por parte de profesionales senior. Excelente ambiente laboral y oportunidades de desarrollo. Ubicación: Madrid Modelo de trabajo: Híbrido Inicio: Marzo 2027",
+   "primera_vez_vista": "2026-12-18",
+   "etiquetas": [],
+   "id": "aab92c76aed0"
   },
   {
    "empresa": "KPMG",
@@ -211,6 +227,22 @@
   },
   {
    "empresa": "EY",
+   "titulo": "Prácticas Technology Consulting Digital Engineering Zaragoza - Marzo 2027",
+   "url": "https://careers.ey.com/ey/job/Zaragoza-Pr%C3%A1cticas-Technology-Consulting-Digital-Engineering-Zaragoza-Marzo-2027-Z-50009/1462699433/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "ciudad": "Zaragoza",
+   "ubicacion_original": "Zaragoza, Z, ES, 50009",
+   "pais": "Spain",
+   "sector": "Consultoría",
+   "departamento": "",
+   "modalidad": "",
+   "fecha_publicacion": "2026-12-02",
+   "descripcion": "En EY, damos forma al futuro con confianza. En EY encontrarás mucho más que un empleo : una oportunidad real para crecer, aprender y dejar huella en una firma global líder. En España somos cerca de 7.000 profesionales , presentes en 15 oficinas , y formamos parte de una red global de más de 400.000 personas que trabajan cada día con un propósito común: Building a Better Working World . En EY impulsamos carreras con impacto, desarrollo estructurado y aprendizaje continuo. Damos forma al futuro con confianza, a través de las personas y la tecnología. #ShapeTheFutureWithConfidence #EYCareers #BuildingABetterWorkingWorld La oportunidad EY es una firma global líder en auditoría, consultoría, estrategia y transacciones, y servicios legales y fiscales, que acompaña a organizaciones públicas y privadas en sus retos más complejos. En EY: Apostamos por la innovación continua Desarrollamos talento a largo plazo dentro de equipos multidisciplinares Impulsamos carreras con propósito y recorrido Descripción del puesto Desde EY Consulting nos hemos adaptado a la naturaleza de los sectores, a las nuevas necesidades que tienen nuestros clientes y los acompañamos en su transformación digital. Somos innovadores, ágiles, colaborativos y alineamos objetivos de estrategia de negocio con las nuevas tecnologías. Uno de nuestros pilares es transformar el negocio a través de nuevas tecnologías e innovación atrayendo y cautivando el talento excepcional. EY Consulting nos dividimos en dos grandes áreas: Business Consulting y Technology Consulting. Desde Business Consulting realizamos proyectos de estrategia de negocio, optimización de procesos y gestión del cambio. En Technology Consulting desarrollamos soluciones vinculadas a las áreas de Big Data & Analytics, Cyberseguridad, SAP, Automatización de procesos de negocio (RPA, NLP…), entorno Cloud, Microsoft, etc. Apostamos por jóvenes sin experiencia, con pasión por el mundo de la Consultoría, que quieran desarrollar su carrera profesional con nosotros. Como parte del equipo, disfrutarás de un entorno creativo, desafiante y colaborativo donde tanto tus ideas como tu talento, tus ganas, tu motivación serán muy valoradas. Requisitos Estar cursando Grado Superior de DAM, DAW Posibilidad de poder gestionar convenio de prácticas con tu centro de estudios Interés por desarrollar tu carrera en el área de Technology Consulting. Buenas habilidades de comunicación, trabajo en equipo y ganas de aprender. Jornada completa Qué ofrecemos Formación práctica en una firma global líder en servicios profesionales. Acompañamiento y mentoring por parte de profesionales del área de Technology Consulting. Ambiente joven, colaborativo e inclusivo. Posibilidad de desarrollo profesional y continuidad dentro de EY tras la beca. Acceso a iniciativas de impacto social, voluntariado, deporte y bienestar. Beneficios y descuentos exclusivos por formar parte de EY.",
+   "primera_vez_vista": "2026-12-03",
+   "etiquetas": [],
+   "id": "6cdfb10083e0"
+  },
+  {
+   "empresa": "EY",
    "titulo": "Prácticas Technology Consulting Platforms Zaragoza - Marzo 2027",
    "url": "https://careers.ey.com/ey/job/Zaragoza-Pr%C3%A1cticas-Technology-Consulting-Platforms-Zaragoza-Marzo-2027-Z-50009/1462694333/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
    "ciudad": "Zaragoza",
@@ -226,20 +258,20 @@
    "id": "ab9d4ab146a7"
   },
   {
-   "empresa": "EY",
-   "titulo": "Prácticas Technology Consulting Digital Engineering Zaragoza - Marzo 2027",
-   "url": "https://careers.ey.com/ey/job/Zaragoza-Pr%C3%A1cticas-Technology-Consulting-Digital-Engineering-Zaragoza-Marzo-2027-Z-50009/1462699433/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "ciudad": "Zaragoza",
-   "ubicacion_original": "Zaragoza, Z, ES, 50009",
+   "empresa": "KPMG",
+   "titulo": "Tech Program Technology and Transformation Enterprise Performance Management - Madrid Enero 2027",
+   "url": "https://carreras.kpmg.es/job/Madrid-Tech-Program-Technology-and-Transformation-Enterprise-Performance-Management-Madrid-Enero-2027-28046/1459315233/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "ciudad": "Madrid",
+   "ubicacion_original": "Madrid, ES, 28046",
    "pais": "Spain",
    "sector": "Consultoría",
    "departamento": "",
    "modalidad": "",
-   "fecha_publicacion": "2026-12-02",
-   "descripcion": "En EY, damos forma al futuro con confianza. En EY encontrarás mucho más que un empleo : una oportunidad real para crecer, aprender y dejar huella en una firma global líder. En España somos cerca de 7.000 profesionales , presentes en 15 oficinas , y formamos parte de una red global de más de 400.000 personas que trabajan cada día con un propósito común: Building a Better Working World . En EY impulsamos carreras con impacto, desarrollo estructurado y aprendizaje continuo. Damos forma al futuro con confianza, a través de las personas y la tecnología. #ShapeTheFutureWithConfidence #EYCareers #BuildingABetterWorkingWorld La oportunidad EY es una firma global líder en auditoría, consultoría, estrategia y transacciones, y servicios legales y fiscales, que acompaña a organizaciones públicas y privadas en sus retos más complejos. En EY: Apostamos por la innovación continua Desarrollamos talento a largo plazo dentro de equipos multidisciplinares Impulsamos carreras con propósito y recorrido Descripción del puesto Desde EY Consulting nos hemos adaptado a la naturaleza de los sectores, a las nuevas necesidades que tienen nuestros clientes y los acompañamos en su transformación digital. Somos innovadores, ágiles, colaborativos y alineamos objetivos de estrategia de negocio con las nuevas tecnologías. Uno de nuestros pilares es transformar el negocio a través de nuevas tecnologías e innovación atrayendo y cautivando el talento excepcional. EY Consulting nos dividimos en dos grandes áreas: Business Consulting y Technology Consulting. Desde Business Consulting realizamos proyectos de estrategia de negocio, optimización de procesos y gestión del cambio. En Technology Consulting desarrollamos soluciones vinculadas a las áreas de Big Data & Analytics, Cyberseguridad, SAP, Automatización de procesos de negocio (RPA, NLP…), entorno Cloud, Microsoft, etc. Apostamos por jóvenes sin experiencia, con pasión por el mundo de la Consultoría, que quieran desarrollar su carrera profesional con nosotros. Como parte del equipo, disfrutarás de un entorno creativo, desafiante y colaborativo donde tanto tus ideas como tu talento, tus ganas, tu motivación serán muy valoradas. Requisitos Estar cursando Grado Superior de DAM, DAW Posibilidad de poder gestionar convenio de prácticas con tu centro de estudios Interés por desarrollar tu carrera en el área de Technology Consulting. Buenas habilidades de comunicación, trabajo en equipo y ganas de aprender. Jornada completa Qué ofrecemos Formación práctica en una firma global líder en servicios profesionales. Acompañamiento y mentoring por parte de profesionales del área de Technology Consulting. Ambiente joven, colaborativo e inclusivo. Posibilidad de desarrollo profesional y continuidad dentro de EY tras la beca. Acceso a iniciativas de impacto social, voluntariado, deporte y bienestar. Beneficios y descuentos exclusivos por formar parte de EY.",
-   "primera_vez_vista": "2026-12-03",
+   "fecha_publicacion": "2026-12-19",
+   "descripcion": "🧩 Sobre el equipo Formarás parte de Corporate Services , un área que acompaña a empresas de diferentes sectores en la optimización de sus procesos financieros mediante soluciones de Enterprise Performance Management (EPM) . Trabajamos con herramientas punteras como OneStream, Anaplan, SAP Analytics Cloud (SAC) , Bluereporting y otras plataformas de análisis y planificación. 🎯 Responsabilidades En esta beca participarás activamente en proyectos reales, realizando tareas como:Apoyo en implantaciones EPM desde cero y en el mantenimiento evolutivo de modelos existentes.Colaboración en actividades de configuración funcional , pruebas y documentación .Elaboración de presentaciones e informes.Análisis de datos financieros y soporte en diagnósticos.Participación en reuniones internas y con cliente . 📚 Lo que aprenderás Modelo financiero corporativo: estructura contable, indicadores clave, jerarquías organizativas, centros de coste, etc. Consolidación financiera: ajustes, eliminaciones, conversión de divisas y reporting consolidado. Planificación financiera: presupuestos, forecasts, escenarios y análisis de desviaciones. Reporting y analítica: cómo convertir datos en insights útiles.Fundamentos técnicos para apoyar la configuración e implantación de herramientas como OneStream, Anaplan o SAC. 👤 Requisitos Estudiantes de doble grado Ingeniería + ADE , Ingeniería Informática , Ingeniería de Sistemas , u otras ingenierías con interés por el negocio.Capacidad analítica, atención al detalle y habilidades de comunicación.Interés por la tecnología aplicada a procesos financieros.No se necesita experiencia previa: buscamos potencial y ganas de aprender. 🌱 Qué ofrecemos Formación continua en procesos financieros corporativos y herramientas EPM.Participación en proyectos reales con clientes de primer nivel.Experiencia en consultoría, trabajo en equipo y relación con cliente.Acompañamiento y mentoría personalizada durante toda la beca.",
+   "primera_vez_vista": "2026-11-25",
    "etiquetas": [],
-   "id": "6cdfb10083e0"
+   "id": "38651996f529"
   },
   {
    "empresa": "Telefónica",
@@ -320,29 +352,13 @@
    "primera_vez_vista": "2026-11-25",
    "etiquetas": [],
    "id": "3a4a1a5e6e8b"
-  },
-  {
-   "empresa": "KPMG",
-   "titulo": "Tech Program Technology and Transformation Enterprise Performance Management - Madrid Enero 2027",
-   "url": "https://carreras.kpmg.es/job/Madrid-Tech-Program-Technology-and-Transformation-Enterprise-Performance-Management-Madrid-Enero-2027-28046/1459315233/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-   "ciudad": "Madrid",
-   "ubicacion_original": "Madrid, ES, 28046",
-   "pais": "Spain",
-   "sector": "Consultoría",
-   "departamento": "",
-   "modalidad": "",
-   "fecha_publicacion": "2026-11-20",
-   "descripcion": "🧩 Sobre el equipo Formarás parte de Corporate Services , un área que acompaña a empresas de diferentes sectores en la optimización de sus procesos financieros mediante soluciones de Enterprise Performance Management (EPM) . Trabajamos con herramientas punteras como OneStream, Anaplan, SAP Analytics Cloud (SAC) , Bluereporting y otras plataformas de análisis y planificación. 🎯 Responsabilidades En esta beca participarás activamente en proyectos reales, realizando tareas como:Apoyo en implantaciones EPM desde cero y en el mantenimiento evolutivo de modelos existentes.Colaboración en actividades de configuración funcional , pruebas y documentación .Elaboración de presentaciones e informes.Análisis de datos financieros y soporte en diagnósticos.Participación en reuniones internas y con cliente . 📚 Lo que aprenderás Modelo financiero corporativo: estructura contable, indicadores clave, jerarquías organizativas, centros de coste, etc. Consolidación financiera: ajustes, eliminaciones, conversión de divisas y reporting consolidado. Planificación financiera: presupuestos, forecasts, escenarios y análisis de desviaciones. Reporting y analítica: cómo convertir datos en insights útiles.Fundamentos técnicos para apoyar la configuración e implantación de herramientas como OneStream, Anaplan o SAC. 👤 Requisitos Estudiantes de doble grado Ingeniería + ADE , Ingeniería Informática , Ingeniería de Sistemas , u otras ingenierías con interés por el negocio.Capacidad analítica, atención al detalle y habilidades de comunicación.Interés por la tecnología aplicada a procesos financieros.No se necesita experiencia previa: buscamos potencial y ganas de aprender. 🌱 Qué ofrecemos Formación continua en procesos financieros corporativos y herramientas EPM.Participación en proyectos reales con clientes de primer nivel.Experiencia en consultoría, trabajo en equipo y relación con cliente.Acompañamiento y mentoría personalizada durante toda la beca.",
-   "primera_vez_vista": "2026-11-25",
-   "etiquetas": [],
-   "id": "38651996f529"
   }
  ],
  "estado": [
   {
    "empresa": "Telefónica",
    "estado": "ok",
-   "total": 40,
+   "total": 41,
    "practicas_it": 3
   },
   {
@@ -360,19 +376,19 @@
   {
    "empresa": "Deloitte",
    "estado": "ok",
-   "total": 58,
+   "total": 57,
    "practicas_it": 4
   },
   {
    "empresa": "KPMG",
    "estado": "ok",
    "total": 30,
-   "practicas_it": 10
+   "practicas_it": 11
   },
   {
    "empresa": "EY",
    "estado": "ok",
-   "total": 92,
+   "total": 90,
    "practicas_it": 3
   },
   {
@@ -483,7 +499,7 @@
   {
    "empresa": "Cabify",
    "estado": "ok",
-   "total": 26,
+   "total": 24,
    "practicas_it": 0
   },
   {
